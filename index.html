@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./index.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="container">
+        <h1 class="logo-tittle">Where in the world?</h1>
+        <button class="dark-mode">
+          <img class="moon-dark" src="./img/moon-dark.svg" alt="" />
+          <img class="moon-light" src="./img/moon-light.svg" alt="" />Dark Mode
+        </button>
+      </nav>
+    </header>
+    <div class="hero container">
+      <div class="search">
+        <img class="search-icon" src="./img/search-icon.svg" alt="" />
+        <input
+          id="search-input"
+          type="search"
+          placeholder="Search for a country…" />
+      </div>
+      <select>
+        <option disabled selected>Filter by Region</option>
+        <option>Africa</option>
+        <option>America</option>
+        <option>Asia</option>
+        <option>Europe</option>
+        <option>Oceania</option>
+      </select>
+    </div>
+    <main class="container" id="main"></main>
+    <script type="module" src="./index.js"></script>
+  </body>
+</html>
