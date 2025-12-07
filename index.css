@@ -160,6 +160,7 @@ span {
   grid-template-columns: repeat(4, 1fr);
   gap: 74px;
   justify-items: center;
+  margin-bottom: 40px;
 }
 
 @media (max-width: 1310px) {
